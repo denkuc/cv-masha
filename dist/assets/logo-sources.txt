@@ -31,3 +31,5 @@ Azure: https://github.com/devicons/devicon/blob/master/icons/azure/azure-origina
 
 SAFe 6 Practitioner badge: https://images.credly.com/images/08703175-4b43-4c72-9075-5c03a9ebe5d0/linkedin_thumb_image.png
 Credential: https://www.credly.com/badges/82185929-a668-47ce-b839-cfcca9773167/linked_in_profile
+
+Columbia University: https://visualidentity.columbia.edu/themes/custom/columbia/assets/img/cu-blue-logo.svg
