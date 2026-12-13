@@ -136,3 +136,5 @@
 .course-status{display:inline-block;font-size:11px;color:var(--accent);background:var(--tint);padding:1px 6px;border-radius:3px;margin-left:4px}
 
 .course-parts li .part-certificate{display:block;width:fit-content;font-size:11px;color:var(--accent);margin-top:3px}
+
+.project-links{display:flex;flex-wrap:wrap;column-gap:20px}
